@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="/pages/products.css">
+    <link rel="stylesheet" href="/pages/style.css">
+</head>
+<body>
+    <div class="product-details-container" id="product-details">
+    </div>
+    <script>
+    async function fetchProduct() {
+        let params = new URLSearchParams(location.search);
+        let id = params.get('id');
+        try {
+            let res = await fetch('https://68918cc0447ff4f11fbcdba8.mockapi.io/Products/' + id);
+            let product = await res.json();
+            document.getElementById('product-details').innerHTML = `
+                <div class="product-details-image">
+                    <img src="${product.image}" alt="${product.title}">
+                </div>
+                <div class="product-details-info">
+                    <div class="product-details-back"><a href="/pages/products.html">&larr; Back to Products</a></div>
+                    <div class="product-details-title">${product.title}</div>
+                    <div class="product-details-price">$${product.price}</div>
+                    <div class="product-details-desc">${product.description}</div>
+                    <button class="add-to-cart-btn">ADD TO CART</button>
+                </div>
+            `;
+        } catch (err) {
+            document.getElementById('product-details').innerHTML = '<h2>Product not found</h2>';
+        }
+    }
+    fetchProduct();
+    </script>
+</body>
+</html>

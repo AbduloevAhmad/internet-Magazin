@@ -1,0 +1,115 @@
+body {
+  background: #f4f6fb;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+  color: #222;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4vw 1rem 4vw;
+  background: #fff;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2.5rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li a {
+  color: #234567;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-links li a:hover {
+  color: #b86a32;
+}
+.logo {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 2.5rem;
+  color: #234567;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.cart {
+  color: #234567;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+}
+.cart-icon {
+  font-size: 2rem;
+}
+.cart-count {
+  background: #b86a32;
+  color: #fff;
+  border-radius: 50%;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-left: 0.3rem;
+}
+
+.about-hero {
+  background: #eaf0f6;
+  padding: 3.5rem 0 2.5rem 0;
+  text-align: left;
+  font-size: 1.4rem;
+  color: #234567;
+  font-weight: 600;
+  padding-left: 6vw;
+}
+.about-breadcrumbs {
+  color: #234567;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.about-section {
+  max-width: 800px;
+  margin: 3rem auto 0 auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+  padding: 3rem 2.5rem 2.5rem 2.5rem;
+  text-align: center;
+}
+.about-section h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 1.2rem;
+}
+.about-section .slash {
+  color: #b86a32;
+  font-size: 2.2rem;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-right: 0.3rem;
+}
+.about-section p {
+  font-size: 1.1rem;
+  color: #234567;
+  line-height: 1.7;
+  margin: 0 auto;
+  max-width: 90%;
+}
+@media (max-width: 700px) {
+  .about-section {
+    padding: 1.5rem 0.7rem;
+  }
+  .about-hero {
+    padding-left: 2vw;
+    font-size: 1.1rem;
+  }
+}

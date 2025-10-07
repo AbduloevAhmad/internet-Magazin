@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="/pages/products.css">
+    <link rel="stylesheet" href="/pages/about.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+    <dialog class="addModal">
+        <form class="addForm">
+            <label>image</label>
+            <input type="text" name="img" placeholder="Enter image URL">
+            <label>title</label>
+            <input type="text" name="title" placeholder="Enter product title">
+            <label>price</label>
+            <input type="number" name="price" placeholder="Enter product price">
+            <button type="button" class="cancelBtn">Cancel</button>
+            <button type="submit">add Product</button>
+        </form>
+    </dialog>
+    <dialog class="editModal">
+        <form class="editForm">
+            <label>image</label>
+            <input type="text" name="img" placeholder="Enter image URL">
+            <label>title</label>
+            <input type="text" name="title" placeholder="Enter product title">
+            <label>price</label>
+            <input type="number" name="price" placeholder="Enter product price">
+            <button type="button" class="cancelBtn1">Cancel</button>
+            <button type="submit">edit Product</button>
+        </form>
+    </dialog>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="/pages/main.html">Home</a></li>
+            <li><a href="/pages/products.html">Products</a></li>
+            <li><a href="/pages/about.html">About</a></li>
+        </ul>
+        <div class="logo">comfy</div>
+        <div class="cart">
+            <span class="cart-icon">&#128722;</span>
+            <span class="cart-count">0</span>
+        </div>
+    </nav>
+    <div class="products-hero">
+        <h2><a href="/pages/main.html">Home</a>/ <a href="/pages/products.html">Products</a></h2>
+    </div>
+    <div class="search-bar">
+        <input type="text" class="search-input" placeholder="Search...">
+        <button class="addBtn">+add New</button>
+    </div>
+    <div class="products-page-container">
+        <div class="products-sidebar">
+            <div class="filter-group">
+                <h3>Company</h3>
+                <ul class="company-list">
+                    <li><a href="#">All</a></li>
+                    <li><a href="#">Ikea</a></li>
+                    <li><a href="#">Marcos</a></li>
+                    <li><a href="#">Caressa</a></li>
+                    <li><a href="#">Liddy</a></li>
+                </ul>
+            </div>
+            <div class="filter-group">
+                <h3>Price</h3>
+                <input type="range" min="0" max="100" value="80" class="price-range">
+                <div class="price-value">Value : $80</div>
+            </div>
+        </div>
+        <div class="productsgrid">
+
+        </div>
+    </div>
+</body>
+<script  src="/productJS/product.js" type="module"></script>
+</html>
